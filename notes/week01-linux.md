@@ -1,0 +1,1 @@
+We learn on how to create Folders and sub folders and how to insert files in that child folders and how to read the content in folder and also how to copy the folder and how to search the log with the word we want
